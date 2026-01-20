@@ -8,10 +8,6 @@
 - **Github**: [netzien5](https://github.com/netzien5)
 - **Discord**: nedeninisorma_
 
-A high-performance **Windows-exclusive (.exe)** CLI application for Minecraft Server Administration and Network Diagnostics.
-
-> **Note**: This tool provides advanced network diagnostics and intelligence gathering. Use responsibly.
-
 ---
 
 ## 📥 Download
