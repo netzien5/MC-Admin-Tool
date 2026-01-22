@@ -4,15 +4,25 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows-win)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+---
 **Developed by:**
 - **Github**: [netzien5](https://github.com/netzien5)
-- **Discord**: nedeninisorma_
+- **Discord**: [bold]nedeninisorma_[/bold] (İletişim & Destek)
+---
+
+A high-performance **Windows-exclusive (.exe)** CLI application for Minecraft Server Administration and Network Diagnostics.
+
+> **Note**: This tool provides advanced network diagnostics and intelligence gathering. Use responsibly.
 
 ---
 
 ## 📥 Download
 Go to the **[Releases](../../releases)** page to download the latest `MCAdminTool.exe`.
-*No installation or Python required.*
+
+### Requirements
+- **Windows 8/10/11** (64-bit)
+- **Node.js** (for Bot features) - [Download here](https://nodejs.org/)
+  - *Optional: Only needed if you want to use the Advanced Bot Connectivity Test feature*
 
 ## ✨ Features
 - **🌍 Server Intelligence**: Real-time MOTD, Player Counts, Version detection (Ping/Query).
@@ -31,7 +41,18 @@ Go to the **[Releases](../../releases)** page to download the latest `MCAdminToo
   - Parse logs for UUID extraction.
 - **🎨 UI/UX**:
   - Beautiful ASCII Art Interface.
+  - **Multi-page Menu System** for easy navigation.
   - **Multi-language Support** (EN, ES, FR, TR, DE, etc.).
+- **🛠️ Advanced Tools (Page 2)**:
+  - **Subdomain Scanner**: Find hidden play, mc, dev nodes.
+  - **BungeeCord Hunter**: Automated port scanning for backend servers.
+  - **RCON Bruteforce**: Password list testing.
+  - **Protocol Analyzer**: SRV record and handshake fingerprinting.
+  - **Server Icon Downloader**: Saves favicon automatically.
+  - **UUID Spoofer**: Get online/offline UUIDs instantly.
+  - **SRV Record Bruteforcer**: Discover hidden nodes via common DNS prefixes.
+  - **Exploit Intelligence**: Lookup vulnerabilities for specific MC versions.
+  - **Subnet IP Scanner**: Discover other servers in the same hosting range.
 
 ## 🚀 How to Use
 1. Download `MCAdminTool.exe`.
